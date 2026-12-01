@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Стомани и заваряемост · Заваряване</title>
+<meta name="description" content="Марки, елементи, въглероден еквивалент, подгряване">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d2561c'/%3E%3Cpath d='M9 22l7-12 7 12' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<button class="ghost menu-btn" id="menu" type="button" aria-label="Меню">☰</button>
+<a class="brand" href="index.html"><span class="brand-mark">⚡</span>Заваряване<span class="brand-sub"> · учебен курс</span></a>
+<span class="spacer"></span>
+<button class="ghost" id="theme" type="button" aria-label="Светла или тъмна тема">Тема</button>
+</div></header>
+<div class="layout">
+<nav class="side" aria-label="Модули"><a class="side-home" href="index.html">← Начало</a><ol><li><a href="modul-1.html"><span class="n">1</span><span>Безопасност и работно място</span></a></li><li><a href="modul-2.html"><span class="n">2</span><span>Как работи заваряването</span></a></li><li><a href="modul-3.html"><span class="n">3</span><span>Електроди</span></a></li><li><a href="modul-4.html" class="active" aria-current="page"><span class="n">4</span><span>Стомани и заваряемост</span></a></li><li><a href="modul-5.html"><span class="n">5</span><span>Съединения, шевове и положения</span></a></li><li><a href="modul-6.html"><span class="n">6</span><span>Чертежи и означения</span></a></li><li><a href="modul-7.html"><span class="n">7</span><span>Техника на заваряване</span></a></li><li><a href="modul-8.html"><span class="n">8</span><span>Дефекти</span></a></li><li><a href="modul-9.html"><span class="n">9</span><span>Контрол и изпитване</span></a></li><li><a href="modul-10.html"><span class="n">10</span><span>Деформации и напрежения</span></a></li></ol></nav>
+<main><p class="eyebrow">Модул 4</p><h1>Стомани и заваряемост</h1><p><strong>След този модул ще можеш</strong> да разчетеш марката на стоманата, да прецениш дали се заварява лесно и да решиш дали трябва подгряване.</p>
+<h3>4.1 Какво е стоманата</h3>
+<p><strong>Стоманата</strong> е сплав на желязо с въглерод (до около 2%). При повече въглерод сплавът е <strong>чугун</strong>. Въглеродът е най-важният елемент: повече въглерод дава повече якост и твърдост, но по-малко пластичност и по-лоша заваряемост.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Вид</th>
+<th>Въглерод</th>
+<th>Заваряемост</th>
+<th>Примери</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Нисковъглеродна</td>
+<td>до 0,25%</td>
+<td>добра</td>
+<td>профили, ламарина, S235, S355</td>
+</tr>
+<tr>
+<td>Средновъглеродна</td>
+<td>0,25–0,6%</td>
+<td>ограничена, често с подгряване</td>
+<td>валове, оси, зъбни колела</td>
+</tr>
+<tr>
+<td>Високовъглеродна</td>
+<td>над 0,6%</td>
+<td>трудна</td>
+<td>пружини, инструменти, релси</td>
+</tr>
+</tbody></table></div>
+<h3>4.2 Означаване</h3>
+<p><strong>По предназначение и якост.</strong> Така се означават повечето стомани, с които ще работиш.</p>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="Как се чете марка стомана" font-size="13"><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Как се чете марката на конструкционна стомана</text><text x="24" y="50" font-size="11.5" fill="var(--cds-text-secondary)">БДС EN 10027-1 и EN 10025-2; пример: S355J2</text><rect x="120" y="70" width="60" height="54" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><rect x="190" y="70" width="110" height="54" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><rect x="310" y="70" width="80" height="54" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="150" y="106" text-anchor="middle" font-size="26" font-weight="700" fill="var(--cds-text-primary)">S</text><text x="245" y="106" text-anchor="middle" font-size="26" font-weight="700" fill="var(--cds-text-primary)">355</text><text x="350" y="106" text-anchor="middle" font-size="26" font-weight="700" fill="var(--cds-text-primary)">J2</text><line x1="24" y1="150" x2="736" y2="150" stroke="var(--cds-chart-grid)"></line><text x="40" y="178" font-weight="700" fill="var(--cds-chart-categorical-1)">S</text><text x="120" y="178" fill="var(--cds-text-primary)">предназначение: конструкционна стомана (Structural)</text><text x="40" y="208" font-weight="700" fill="var(--cds-chart-categorical-1)">355</text><text x="120" y="208" fill="var(--cds-text-primary)">минимална граница на провлачане: 355 MPa (при дебелина до 16 мм)</text><text x="40" y="238" font-weight="700" fill="var(--cds-chart-categorical-1)">J2</text><text x="120" y="238" fill="var(--cds-text-primary)">ударна жилавост: поне 27 J при −20 °C</text><text x="120" y="268" font-size="11.5" fill="var(--cds-text-secondary)">JR = 27 J при +20 °C · J0 = при 0 °C · J2 = при −20 °C · K2 = 40 J при −20 °C</text><text x="120" y="288" font-size="11.5" fill="var(--cds-text-secondary)">Колкото по-ниска е температурата, толкова по-добре стоманата понася удар на студ.</text></svg><figcaption>Фиг. 4.1 · марка на конструкционна стомана</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Буква</th>
+<th>Предназначение</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>S</strong></td>
+<td>Конструкционни (профили, ламарина)</td>
+</tr>
+<tr>
+<td><strong>P</strong></td>
+<td>Съдове под налягане</td>
+</tr>
+<tr>
+<td><strong>L</strong></td>
+<td>Тръбопроводи</td>
+</tr>
+<tr>
+<td><strong>E</strong></td>
+<td>Машинни елементи</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>Армировка за бетон</td>
+</tr>
+<tr>
+<td><strong>R</strong></td>
+<td>Релси</td>
+</tr>
+<tr>
+<td><strong>G</strong> отпред</td>
+<td>Отливка (напр. GS235)</td>
+</tr>
+</tbody></table></div>
+<p><strong>По химичен състав.</strong> Ползва се за легирани стомани.</p>
+<ul>
+<li><strong>42CrMo4:</strong> 0,42% въглерод (числото отпред се дели на 100: 42 ÷ 100 = 0,42%), легирана с хром и молибден. Числото в края (4) е съдържанието на хрома, умножено по 4, тоест около 1% хром. Трудно заваряема.</li>
+<li><strong>X5CrNi18-10:</strong> <strong>X</strong> значи високолегирана. 0,05% въглерод, 18% хром, 10% никел. Това е обикновената неръждавейка (по AISI: 304).</li>
+</ul>
+<p><strong>Старите и руските марки</strong> (Ст3, 09Г2С и др.) все още се срещат в стари чертежи и учебници. Грубо: Ст3 е близка до S235, а 09Г2С е близка до S355. За точни еквиваленти има специални таблици.</p>
+<h3>4.3 Как влияят елементите</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Елемент</th>
+<th>Роля</th>
+<th>При заваряване</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Въглерод (C)</strong></td>
+<td>якост, твърдост</td>
+<td>повече C = закаляване и студени пукнатини</td>
+</tr>
+<tr>
+<td><strong>Манган (Mn), силиций (Si)</strong></td>
+<td>дезоксиданти, якост</td>
+<td>полезни, намаляват горещите пукнатини</td>
+</tr>
+<tr>
+<td><strong>Хром (Cr), никел (Ni), молибден (Mo)</strong></td>
+<td>легиращи: специални свойства (корозионна устойчивост, топлоустойчивост, якост)</td>
+<td>изискват подходящи електроди и често подгряване</td>
+</tr>
+<tr>
+<td><strong>Сяра (S)</strong></td>
+<td>вредна примес</td>
+<td><strong>горещи пукнатини</strong>, червена крехкост</td>
+</tr>
+<tr>
+<td><strong>Фосфор (P)</strong></td>
+<td>вредна примес</td>
+<td><strong>студена крехкост</strong>, по-малко пластичност</td>
+</tr>
+<tr>
+<td><strong>Водород (H)</strong></td>
+<td>идва от влага, масло, ръжда</td>
+<td><strong>студени пукнатини</strong>, понякога часове след заваряването</td>
+</tr>
+<tr>
+<td><strong>Кислород (O), азот (N)</strong></td>
+<td>идват от въздуха</td>
+<td><strong>пори</strong> и крехкост, ако ваната не е защитена</td>
+</tr>
+</tbody></table></div>
+<p><strong>Спокойна, полуспокойна, кипяща:</strong> според това колко добре е дезоксидирана стоманата при топенето. Спокойната е напълно дезоксидирана и е най-еднородна, затова се заварява най-добре.</p>
+<h3>4.4 Заваряемост и въглероден еквивалент</h3>
+<p><strong>Заваряемостта</strong> е способността на метала да се завари без пукнатини и с добри свойства на шева. Оценява се с <strong>въглеродния еквивалент (Cекв)</strong>: едно число, което събира влиянието на всички елементи, които закаляват стоманата.</p>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="Заваряемост според въглеродния еквивалент" font-size="13"><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Колкото по-висок е Cекв, толкова по-трудно се заварява</text><g><rect x="60" y="80" width="266.6666666666667" height="50" fill="var(--cds-chart-categorical-1)" fill-opacity="0.1"></rect><rect x="326.6666666666667" y="80" width="106.66666666666669" height="50" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25"></rect><rect x="433.33333333333337" y="80" width="106.66666666666663" height="50" fill="var(--cds-chart-categorical-1)" fill-opacity="0.45"></rect><rect x="540" y="80" width="160" height="50" fill="var(--cds-chart-categorical-1)" fill-opacity="0.7"></rect></g><text x="185" y="110" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">без ограничения</text><text x="380" y="110" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">добра</text><text x="487" y="110" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">ограничена</text><text x="620" y="110" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">трудна</text><g stroke="var(--cds-chart-axis)"><line x1="60" y1="130" x2="700" y2="130"></line><line x1="60" y1="130" x2="60" y2="136"></line><line x1="326.6666666666667" y1="130" x2="326.6666666666667" y2="136"></line><line x1="433.33333333333337" y1="130" x2="433.33333333333337" y2="136"></line><line x1="540" y1="130" x2="540" y2="136"></line><line x1="700" y1="130" x2="700" y2="136"></line></g><text x="60" y="152" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">0</text><text x="327" y="152" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">0,25</text><text x="433" y="152" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">0,35</text><text x="540" y="152" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">0,45</text><text x="700" y="152" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">0,60</text><text x="380" y="172" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">въглероден еквивалент Cекв</text><g stroke="var(--cds-text-primary)" stroke-width="1.5"><line x1="433.33333333333337" y1="60" x2="433.33333333333337" y2="80"></line><line x1="486.66666666666674" y1="60" x2="486.66666666666674" y2="80"></line><line x1="540" y1="60" x2="540" y2="80"></line></g><text x="433" y="56" text-anchor="end" font-size="11.5" fill="var(--cds-text-primary)">S235 макс.</text><text x="487" y="48" text-anchor="middle" font-size="11.5" fill="var(--cds-text-primary)">S275</text><text x="544" y="56" font-size="11.5" fill="var(--cds-text-primary)">S355 макс.</text><text x="24" y="216" font-weight="600" fill="var(--cds-text-primary)">Формула (IIW):</text><text x="24" y="244" font-size="17" fill="var(--cds-text-primary)">Cекв = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15</text><text x="24" y="272" font-size="11.5" fill="var(--cds-text-secondary)">Стойностите са в % от сертификата на материала. Маркерите горе са максимумите по EN 10025-2</text><text x="24" y="290" font-size="11.5" fill="var(--cds-text-secondary)">за листове до 30 мм; реалната стомана обикновено е под тях.</text></svg><figcaption>Фиг. 4.2 · заваряемост според Cекв</figcaption></figure>
+<p><strong>Пример.</strong> Сертификат на S355: C 0,18; Mn 1,40; Cr 0,05; Mo 0,02; V 0,01; Ni 0,05; Cu 0,10.</p>
+<p>Cекв = 0,18 + 1,40/6 + (0,05 + 0,02 + 0,01)/5 + (0,05 + 0,10)/15 = 0,18 + 0,233 + 0,016 + 0,010 = <strong>около 0,44</strong>. Границата на ограничената заваряемост: при по-дебел лист или на студ ще трябва подгряване.</p>
+<h3>4.5 Предварително подгряване</h3>
+<p>Подгряването <strong>забавя изстиването</strong>. Така стоманата не се закалява, а водородът има време да излезе, преди да предизвика пукнатини.</p>
+<p><strong>Кога е нужно:</strong> когато е изпълнено поне едно от тези:</p>
+<ul>
+<li>дебелина над 25 мм;</li>
+<li>въглерод над 0,20%;</li>
+<li>Cекв над 0,45.</li>
+</ul>
+<p>Температурата се изчислява от Cекв и дебелината (например по формулата на Сеферин или по БДС EN 1011-2). Ако се получи под около 90 °C, не се подгрява.</p>
+<p><strong>Как се прави:</strong> с газова горелка, равномерно, на широка ивица от двете страни на шева. Температурата се проверява с термокреда или контактен термометър. При студ (под +5 °C) дори обикновената стомана се затопля леко, за да се прогони влагата.</p>
+<h3>4.6 Други метали накратко</h3>
+<ul>
+<li><strong>Неръждавейка:</strong> иска свои електроди и тел, подбрани по марката (например за 304 се ползва тип 308L). Изкривява се повече от обикновената стомана, и не трябва да се прегрява.</li>
+<li><strong>Чугун:</strong> крехък е. При бързо изстиване край шева се образува бял чугун („избелване“) и пукнатини. Затова или се подгрява силно и се охлажда бавно, или се заварява студено с никелови електроди, на къси шевове по 30–50 мм.</li>
+<li><strong>Медни сплави:</strong> <strong>месинг</strong> (мед + цинк) и <strong>бронз</strong> (мед + калай или други елементи). Медта провежда много добре топлина, затова иска повече топлина и подгряване.</li>
+</ul>
+
+<section class="quiz" id="quiz" aria-live="polite"><h2>Самопроверка</h2><p>Тестът се зарежда…</p></section>
+<script type="application/json" id="quiz-data">[{"q":"Какво означава S235JR?","o":["Неръждавейка с 23,5% хром","Конструкционна стомана, граница на провлачане 235 MPa, 27 J при +20 °C","Стомана за релси","Отливка с 0,235% въглерод"],"a":1,"e":"S е конструкционна, 235 е минималната граница на провлачане в MPa, JR е 27 J ударна жилавост при +20 °C."},{"q":"Кой елемент е главната причина за горещи пукнатини?","o":["Манганът","Сярата","Никелът","Силицият"],"a":1,"e":"Сярата образува нискотопима евтектика по границите на зърната и металът се къса, докато изстива (червена крехкост)."},{"q":"Стомана с C 0,22% и дебелина 12 мм. Нужно ли е подгряване?","o":["Не, дебелината е под 25 мм","Да, въглеродът е над 0,20%","Само ако е зима","Само при TIG"],"a":1,"e":"Достатъчно е едно от условията: дебелина над 25 мм, въглерод над 0,20% или Cекв над 0,45. Температурата после се изчислява."},{"q":"Защо подгряването намалява пукнатините?","o":["Защото топи шлаката","Забавя изстиването: стоманата не се закалява и водородът излиза","Защото почиства ръждата","Защото увеличава тока"],"a":1,"e":"При бавно изстиване стоманата не става крехка, а водородът има време да излезе, преди да предизвика студени пукнатини."},{"q":"Колко въглерод има 42CrMo4?","o":["42%","4,2%","0,42%","0,042%"],"a":2,"e":"Числото отпред се дели на 100: 42 ÷ 100 = 0,42% въглерод."}]</script>
+<div class="pager"><a href="modul-3.html"><small>← Модул 3</small>Електроди</a><a class="next" href="modul-5.html"><small>Модул 5 →</small>Съединения, шевове и положения</a></div>
+<footer>Учебен материал, написан наново по учебни презентации, наръчници на ESAB, технически статии и стандарти (БДС EN ISO). Не замества обучение с инструктор и не е официален стандарт. При съмнение водещи са инструкцията на производителя, чертежът и указанията на инструктора.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

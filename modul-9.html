@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9. Контрол и изпитване · Заваряване</title>
+<meta name="description" content="Визуален контрол, ISO 5817, изпит по ISO 9606-1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d2561c'/%3E%3Cpath d='M9 22l7-12 7 12' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<button class="ghost menu-btn" id="menu" type="button" aria-label="Меню">☰</button>
+<a class="brand" href="index.html"><span class="brand-mark">⚡</span>Заваряване<span class="brand-sub"> · учебен курс</span></a>
+<span class="spacer"></span>
+<button class="ghost" id="theme" type="button" aria-label="Светла или тъмна тема">Тема</button>
+</div></header>
+<div class="layout">
+<nav class="side" aria-label="Модули"><a class="side-home" href="index.html">← Начало</a><ol><li><a href="modul-1.html"><span class="n">1</span><span>Безопасност и работно място</span></a></li><li><a href="modul-2.html"><span class="n">2</span><span>Как работи заваряването</span></a></li><li><a href="modul-3.html"><span class="n">3</span><span>Електроди</span></a></li><li><a href="modul-4.html"><span class="n">4</span><span>Стомани и заваряемост</span></a></li><li><a href="modul-5.html"><span class="n">5</span><span>Съединения, шевове и положения</span></a></li><li><a href="modul-6.html"><span class="n">6</span><span>Чертежи и означения</span></a></li><li><a href="modul-7.html"><span class="n">7</span><span>Техника на заваряване</span></a></li><li><a href="modul-8.html"><span class="n">8</span><span>Дефекти</span></a></li><li><a href="modul-9.html" class="active" aria-current="page"><span class="n">9</span><span>Контрол и изпитване</span></a></li><li><a href="modul-10.html"><span class="n">10</span><span>Деформации и напрежения</span></a></li></ol></nav>
+<main><p class="eyebrow">Модул 9</p><h1>Контрол и изпитване</h1><p><strong>След този модул ще можеш</strong> да провериш собствения си шев, да знаеш какво се допуска и какво те чака на изпита за сертификат.</p>
+<h3>9.1 Контролът е на три етапа</h3>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="Контролът в три етапа" font-size="13"><defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--cds-chart-categorical-1)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Контролът не е само след шева: три етапа</text><rect x="24" y="70" width="220" height="210" rx="10" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><rect x="270" y="70" width="220" height="210" rx="10" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><rect x="516" y="70" width="220" height="210" rx="10" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><line x1="246" y1="175" x2="268" y2="175" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5" marker-end="url(#fl)"></line><line x1="492" y1="175" x2="514" y2="175" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5" marker-end="url(#fl)"></line><g><text x="40" y="100" font-weight="700" fill="var(--cds-text-primary)">1 · ПРЕДИ</text><text x="40" y="128" font-size="12" fill="var(--cds-text-primary)">• чертеж, материал, електроди</text><text x="40" y="152" font-size="12" fill="var(--cds-text-primary)">• скосяване, процеп, прилягане</text><text x="40" y="176" font-size="12" fill="var(--cds-text-primary)">• чисти ръбове</text><text x="40" y="200" font-size="12" fill="var(--cds-text-primary)">• сухи електроди, ток</text><text x="40" y="224" font-size="12" fill="var(--cds-text-primary)">• подгряване, ако трябва</text></g><g><text x="286" y="100" font-weight="700" fill="var(--cds-text-primary)">2 · ПО ВРЕМЕ</text><text x="286" y="128" font-size="12" fill="var(--cds-text-primary)">• ред на шевовете</text><text x="286" y="152" font-size="12" fill="var(--cds-text-primary)">• чистене между слоевете</text><text x="286" y="176" font-size="12" fill="var(--cds-text-primary)">• оглед на корена</text><text x="286" y="200" font-size="12" fill="var(--cds-text-primary)">• температура между слоевете</text><text x="286" y="224" font-size="12" fill="var(--cds-text-primary)">• изкривяване</text></g><g><text x="532" y="100" font-weight="700" fill="var(--cds-text-primary)">3 · СЛЕД</text><text x="532" y="128" font-size="12" fill="var(--cds-text-primary)">• почистване на шлаката</text><text x="532" y="152" font-size="12" fill="var(--cds-text-primary)">• визуален контрол</text><text x="532" y="176" font-size="12" fill="var(--cds-text-primary)">• измерване с шаблон</text><text x="532" y="200" font-size="12" fill="var(--cds-text-primary)">• размери на детайла</text><text x="532" y="224" font-size="12" fill="var(--cds-text-primary)">• изпитвания, ако се искат</text></g><text x="24" y="294" font-size="11.5" fill="var(--cds-text-secondary)">Повечето дефекти се предотвратяват на етап 1 и 2. На етап 3 само се откриват, когато вече са се случили.</text></svg><figcaption>Фиг. 9.1 · трите етапа на контрола</figcaption></figure>
+<h3>9.2 Визуален контрол (БДС EN ISO 17637)</h3>
+<p>Най-честият и най-важният контрол. Прави се след почистване на шлаката, при добра светлина и от близо. Полезни са фенерче, лупа и огледалце за места, които не се виждат.</p>
+<ul>
+<li><input disabled="" type="checkbox"> Няма пукнатини, включително в кратера.</li>
+<li><input disabled="" type="checkbox"> Няма подрез и наплив по двата ръба.</li>
+<li><input disabled="" type="checkbox"> Няма видими пори и шлака.</li>
+<li><input disabled="" type="checkbox"> Размерът (a или z) и дължината отговарят на чертежа.</li>
+<li><input disabled="" type="checkbox"> Ширината и височината са равни по цялата дължина.</li>
+<li><input disabled="" type="checkbox"> Продълженията не се забелязват.</li>
+<li><input disabled="" type="checkbox"> Кратерът е запълнен.</li>
+<li><input disabled="" type="checkbox"> При челен шев: коренът отзад е проварен равномерно.</li>
+</ul>
+<h3>9.3 Измерване</h3>
+<p>С <strong>шаблон за заваръчни шевове</strong> се мерят дебелината a и катетът z на ъглов шев, усилването на челен шев, дълбочината на подреза и ъгълът на скосяването. Мери на няколко места, не само там, където изглежда най-добре.</p>
+<h3>9.4 Нива на качество (БДС EN ISO 5817)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ниво</th>
+<th>Изискване</th>
+<th>Къде се ползва</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>B</strong></td>
+<td>Високо</td>
+<td>Отговорни конструкции, съдове под налягане, често и на изпита за сертификат</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>Средно</td>
+<td>Най-често при стоманени конструкции</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td>Ниско</td>
+<td>Неотговорни детайли</td>
+</tr>
+</tbody></table></div>
+<p>Пукнатините не се допускат на никое ниво. За останалите дефекти стандартът дава точни граници за всяко ниво, според дебелината.</p>
+<h3>9.5 Разрушителни изпитвания</h3>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="Изпитване на счупване и макроразрез" font-size="13"><defs><marker id="fx2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--cds-chart-categorical-1)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Как се вижда какво има вътре в шева</text><text x="24" y="70" font-weight="600" fill="var(--cds-text-primary)">Изпитване на счупване</text><rect x="60" y="250" width="240" height="16" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><rect x="170" y="120" width="12" height="130" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><polygon points="170,250 140,250 170,220" fill="var(--cds-chart-categorical-1)" fill-opacity="0.3" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></polygon><line x1="250" y1="132" x2="190" y2="132" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5" marker-end="url(#fx2)"></line><text x="196" y="118" font-size="11.5" fill="var(--cds-text-primary)">удар към шева</text><text x="190" y="240" font-size="11.5" fill="var(--cds-text-primary)">← коренът се отваря</text><text x="24" y="296" font-size="11.5" fill="var(--cds-text-secondary)">Шев само от едната страна. Прегъваш стойката към шева,</text><text x="24" y="314" font-size="11.5" fill="var(--cds-text-secondary)">докато се счупи, и гледаш повърхността на счупването.</text><text x="420" y="70" font-weight="600" fill="var(--cds-text-primary)">Макроразрез (напречно срязване)</text><rect x="420" y="250" width="140" height="16" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><rect x="480" y="150" width="12" height="100" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><polygon points="492,250 532,250 492,210" fill="var(--cds-chart-categorical-1)" fill-opacity="0.3" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></polygon><ellipse cx="490" cy="251" rx="8" ry="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.6"></ellipse><text x="490" y="296" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">ДОБРЕ</text><text x="490" y="314" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">провар до корена</text><rect x="600" y="250" width="136" height="16" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><rect x="660" y="150" width="12" height="100" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><polygon points="672,250 712,250 672,210" fill="var(--cds-chart-categorical-1)" fill-opacity="0.3" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></polygon><polygon points="672,250 682,250 672,240" fill="var(--cds-text-primary)"></polygon><text x="668" y="296" text-anchor="middle" font-weight="600" fill="var(--cds-text-primary)">ЗЛЕ</text><text x="668" y="314" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">непровар в корена</text></svg><figcaption>Фиг. 9.2 · разрушителни изпитвания</figcaption></figure>
+<ul>
+<li><strong>Изпитване на счупване:</strong> за ъглови шевове. Показва провар, пори и шлака по цялата дължина.</li>
+<li><strong>Макроразрез:</strong> шевът се срязва напречно, шлифова се и се проявява. Вижда се проварът и слоевете.</li>
+<li><strong>Изпитване на огъване:</strong> за челни шевове. Лента с шева се огъва под голям ъгъл. Ако има дефект, се пука.</li>
+</ul>
+<h3>9.6 Безразрушителен контрол</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Как работи</th>
+<th>Какво намира</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>VT</strong> визуален</td>
+<td>оглед и измерване</td>
+<td>всичко на повърхността</td>
+</tr>
+<tr>
+<td><strong>PT</strong> капилярен</td>
+<td>цветен спрей влиза в пукнатините, бял проявител ги показва</td>
+<td>фини пукнатини и пори на повърхността</td>
+</tr>
+<tr>
+<td><strong>MT</strong> магнитен</td>
+<td>магнитно поле и железен прах</td>
+<td>пукнатини на и точно под повърхността</td>
+</tr>
+<tr>
+<td><strong>UT</strong> ултразвуков</td>
+<td>звукови вълни се отразяват от дефектите</td>
+<td>вътрешни дефекти, непровар</td>
+</tr>
+<tr>
+<td><strong>RT</strong> рентгенов</td>
+<td>снимка през шева върху филм: <strong>негативно изображение</strong>, дефектите са по-тъмни</td>
+<td>пори, шлака, непровар</td>
+</tr>
+</tbody></table></div>
+<h3>9.7 Изпитът за сертификат (БДС EN ISO 9606-1)</h3>
+<p>Заварчикът заварява пробно парче пред изпитващ. Парчето се проверява визуално и с разрушително изпитване (счупване или макроразрез за ъглов шев; огъване или рентген за челен). Сертификатът важи само за описаните в него условия.</p>
+<p><strong>Примерно означение:</strong> ISO 9606-1 <strong>111 P FW FM1 B t10 PF ml</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Част</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>111</td>
+<td>процес: електрожен</td>
+</tr>
+<tr>
+<td>P</td>
+<td>лист (T за тръба)</td>
+</tr>
+<tr>
+<td>FW</td>
+<td>ъглов шев (BW за челен)</td>
+</tr>
+<tr>
+<td>FM1</td>
+<td>група добавъчни материали: за нелегирани и дребнозърнести стомани</td>
+</tr>
+<tr>
+<td>B</td>
+<td>вид електрод: базичен (R за рутилов)</td>
+</tr>
+<tr>
+<td>t10</td>
+<td>дебелина на пробното парче: 10 мм</td>
+</tr>
+<tr>
+<td>PF</td>
+<td>положение: вертикално нагоре</td>
+</tr>
+<tr>
+<td>ml</td>
+<td>многослоен (sl за еднослоен)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Валидност:</strong> на всеки 6 месеца работодателят или инспекторът потвърждава, че заварчикът продължава да работи в тези условия. Сертификатът се подновява по един от три начина, избран при издаването: нов изпит на всеки 3 години; на всеки 2 години с изпитване на два шева от последните 6 месеца; или без срок, докато работодателят документира, че заварчикът работи с потвърдено качество. Ако има прекъсване в работата повече от 6 месеца, сертификатът губи валидност.</p>
+
+<section class="quiz" id="quiz" aria-live="polite"><h2>Самопроверка</h2><p>Тестът се зарежда…</p></section>
+<script type="application/json" id="quiz-data">[{"q":"Защо най-важният контрол е преди и по време на заваряването?","o":["Защото е по-евтин","Защото тогава дефектите се предотвратяват, а после само се откриват","Защото така пише в чертежа","Не е най-важен"],"a":1,"e":"На етап 1 и 2 дефектите се предотвратяват. След това само се откриват и поправката е скъпа."},{"q":"Кой метод дава негативно изображение на шева?","o":["Ултразвуковият (UT)","Рентгеновият (RT)","Капилярният (PT)","Магнитният (MT)"],"a":1,"e":"Рентгеновата снимка е негатив: дефектите (пори, шлака) излизат по-тъмни."},{"q":"Допуска ли се малка пукнатина при ниво D по ISO 5817?","o":["Да, при ниво D се допуска","Не, пукнатини не се допускат на никое ниво","Само до 1 мм","Само в кратера"],"a":1,"e":"Пукнатините не се допускат на никое ниво на качество."},{"q":"Какво значат „FW“ и „PF“ в ISO 9606-1?","o":["Челен шев, таван","Ъглов шев, вертикално нагоре","Тръба, хоризонтално","Лист, отгоре"],"a":1,"e":"FW е ъглов шев (BW челен). PF е вертикално нагоре."},{"q":"Колко често се потвърждава сертификатът по ISO 9606-1?","o":["Всяка година","На всеки 6 месеца","На всеки 3 години","Никога"],"a":1,"e":"На всеки 6 месеца работодателят или инспекторът потвърждава, че заварчикът работи в тези условия. Подновяването е на 2 или 3 години, или без срок по третия вариант."}]</script>
+<div class="pager"><a href="modul-8.html"><small>← Модул 8</small>Дефекти</a><a class="next" href="modul-10.html"><small>Модул 10 →</small>Деформации и напрежения</a></div>
+<footer>Учебен материал, написан наново по учебни презентации, наръчници на ESAB, технически статии и стандарти (БДС EN ISO). Не замества обучение с инструктор и не е официален стандарт. При съмнение водещи са инструкцията на производителя, чертежът и указанията на инструктора.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Електроди · Заваряване</title>
+<meta name="description" content="Обмазки, означения, ток, полярност, съхранение">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d2561c'/%3E%3Cpath d='M9 22l7-12 7 12' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<button class="ghost menu-btn" id="menu" type="button" aria-label="Меню">☰</button>
+<a class="brand" href="index.html"><span class="brand-mark">⚡</span>Заваряване<span class="brand-sub"> · учебен курс</span></a>
+<span class="spacer"></span>
+<button class="ghost" id="theme" type="button" aria-label="Светла или тъмна тема">Тема</button>
+</div></header>
+<div class="layout">
+<nav class="side" aria-label="Модули"><a class="side-home" href="index.html">← Начало</a><ol><li><a href="modul-1.html"><span class="n">1</span><span>Безопасност и работно място</span></a></li><li><a href="modul-2.html"><span class="n">2</span><span>Как работи заваряването</span></a></li><li><a href="modul-3.html" class="active" aria-current="page"><span class="n">3</span><span>Електроди</span></a></li><li><a href="modul-4.html"><span class="n">4</span><span>Стомани и заваряемост</span></a></li><li><a href="modul-5.html"><span class="n">5</span><span>Съединения, шевове и положения</span></a></li><li><a href="modul-6.html"><span class="n">6</span><span>Чертежи и означения</span></a></li><li><a href="modul-7.html"><span class="n">7</span><span>Техника на заваряване</span></a></li><li><a href="modul-8.html"><span class="n">8</span><span>Дефекти</span></a></li><li><a href="modul-9.html"><span class="n">9</span><span>Контрол и изпитване</span></a></li><li><a href="modul-10.html"><span class="n">10</span><span>Деформации и напрежения</span></a></li></ol></nav>
+<main><p class="eyebrow">Модул 3</p><h1>Електроди</h1><p><strong>След този модул ще можеш</strong> да прочетеш кутия с електроди, да избереш подходящ електрод, диаметър и ток за задачата и да ги съхраняваш така, че да не ти създават дефекти.</p>
+<h3>3.1 Устройство</h3>
+<p>Обмазаният електрод има две части: <strong>метален тел</strong> (сърцевината) и <strong>обмазка</strong> около него. Единият край е чист, за да го хване щипката. Другият е за палене.</p>
+<figure><svg viewBox="0 0 760 340" role="img" aria-label="Устройство на обмазан електрод" font-size="13"><defs><marker id="el-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cds-chart-axis)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Обмазаният електрод: метален тел, покрит с обмазка</text><rect x="80" y="155" width="545" height="10" fill="var(--cds-chart-axis)"></rect><g><rect x="140" y="146" width="160" height="28" rx="3" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><rect x="420" y="146" width="200" height="28" rx="3" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><rect x="300" y="146" width="120" height="28" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="1" stroke-dasharray="4 4"></rect><path d="M620 146L632 160L620 174" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></path></g><line x1="360" y1="155" x2="360" y2="110" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="346" y="102" fill="var(--cds-text-primary)">1 · тел: носи тока и става шев</text><line x1="220" y1="146" x2="220" y2="76" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="206" y="70" fill="var(--cds-text-primary)">2 · обмазка: пази и оформя шева</text><line x1="110" y1="165" x2="110" y2="222" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="60" y="240" font-size="11.5" fill="var(--cds-text-primary)">чист край: за щипката</text><line x1="626" y1="174" x2="626" y2="222" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="700" y="240" text-anchor="end" font-size="11.5" fill="var(--cds-text-primary)">край за палене</text><text x="360" y="196" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">(обмазката е показана в разрез)</text><line x1="80" y1="270" x2="632" y2="270" stroke="var(--cds-chart-axis)" stroke-width="1" marker-start="url(#el-arrow)" marker-end="url(#el-arrow)"></line><text x="356" y="290" text-anchor="middle" font-size="11.5" fill="var(--cds-text-primary)">l — дължина, обикновено 250–450 мм</text><g><circle cx="690" cy="120" r="26" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></circle><circle cx="690" cy="120" r="10" fill="var(--cds-chart-axis)"></circle><text x="690" y="76" text-anchor="middle" font-size="11.5" fill="var(--cds-text-secondary)">напречно сечение</text><text x="690" y="164" text-anchor="middle" font-size="11.5" fill="var(--cds-text-primary)">dₑ — тел</text><text x="690" y="180" text-anchor="middle" font-size="11.5" fill="var(--cds-text-primary)">dₒ — с обмазката</text></g><text x="24" y="322" font-weight="600" fill="var(--cds-text-primary)">Диаметърът на електрода е диаметърът на тела (dₑ), не на обмазката.</text></svg><figcaption>Фиг. 3.1 · устройство на електрода</figcaption></figure>
+<ul>
+<li><strong>Стандартни диаметри:</strong> 1,6; 2,0; 2,5; 3,2 (или 3,25); 4,0; 5,0; 6,0 мм. За начало и за тънък метал най-често се ползват 2,5 и 3,2 мм.</li>
+<li><strong>Дебелина на обмазката:</strong> определя се от съотношението между диаметъра с обмазката и диаметъра на тела. Електродите са тънко, средно, дебело и свръхдебело обмазани. <strong>Дебело обмазаните</strong> са най-масовите. В обмазката на свръхдебелите има метален прах, затова наваряват повече метал за единица време.</li>
+</ul>
+<h3>3.2 Какво прави обмазката</h3>
+<p>Когато дъгата гори, обмазката изгаря заедно с тела. Тя върши пет неща едновременно:</p>
+<figure><svg viewBox="0 0 760 360" role="img" aria-label="Как работи обмазката" font-size="13"><defs><marker id="dir-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--cds-text-primary)"></path></marker></defs><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Какво се случва под дъгата</text><text x="24" y="50" font-size="11.5" fill="var(--cds-text-secondary)">Страничен изглед; заваряването върви надясно</text><rect x="60" y="260" width="640" height="36" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><g><path d="M60 260Q220 236 395 258Z" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></path><path d="M60 252Q220 228 370 250L372 256Q220 236 60 258Z" fill="var(--cds-text-primary)" fill-opacity="0.75"></path></g><ellipse cx="418" cy="260" rx="30" ry="8" fill="var(--cds-chart-categorical-1)" fill-opacity="0.7"></ellipse><ellipse cx="425" cy="225" rx="60" ry="40" fill="var(--cds-chart-categorical-1)" fill-opacity="0.08" stroke="var(--cds-chart-categorical-1)" stroke-width="1" stroke-dasharray="4 4"></ellipse><g><line x1="520" y1="70" x2="436" y2="222" stroke="var(--cds-chart-categorical-1)" stroke-opacity="0.35" stroke-width="22"></line><line x1="520" y1="70" x2="436" y2="222" stroke="var(--cds-chart-axis)" stroke-width="7"></line></g><path d="M436 224L426 234L438 240L424 250" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5"></path><line x1="470" y1="318" x2="560" y2="318" stroke="var(--cds-text-primary)" stroke-width="2" marker-end="url(#dir-arrow)"></line><text x="570" y="322" font-size="11.5" fill="var(--cds-text-primary)">посока на заваряване</text><line x1="500" y1="110" x2="560" y2="110" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="566" y="114" fill="var(--cds-text-primary)">обмазка: дава газ и шлака</text><line x1="476" y1="150" x2="560" y2="150" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="566" y="154" fill="var(--cds-text-primary)">тел: топи се и пълни шева</text><line x1="470" y1="210" x2="560" y2="196" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="566" y="194" fill="var(--cds-text-primary)">газ: пази ваната от въздуха</text><line x1="440" y1="238" x2="560" y2="232" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="566" y="236" fill="var(--cds-text-primary)">дъга: над 3500 °C</text><line x1="440" y1="262" x2="560" y2="270" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="566" y="274" fill="var(--cds-text-primary)">вана: течен метал</text><line x1="240" y1="238" x2="200" y2="120" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="60" y="100" fill="var(--cds-text-primary)">шлака: покрива шева, докато изстива,</text><text x="60" y="116" fill="var(--cds-text-primary)">после се маха с чук и четка</text><line x1="160" y1="254" x2="120" y2="220" stroke="var(--cds-chart-axis)" stroke-width="1"></line><text x="60" y="210" fill="var(--cds-text-primary)">готов шев</text></svg><figcaption>Фиг. 3.2 · газ, шлака и вана</figcaption></figure>
+<ol>
+<li><strong>Газова защита.</strong> Изгарянето отделя газ, който изтласква въздуха от ваната. Без него кислородът и азотът влизат в метала и дават пори и крехкост.</li>
+<li><strong>Шлака.</strong> Разтопената обмазка плува върху ваната и покрива шева, докато изстива. Така той изстива по-бавно и е защитен от въздуха.</li>
+<li><strong>Стабилна дъга.</strong> Обмазката съдържа елементи, които лесно се йонизират. Дъгата пали по-лесно и гори по-равно.</li>
+<li><strong>Почистване на метала.</strong> Манганът и силицият в обмазката свързват кислорода (дезоксидиране).</li>
+<li><strong>Легиране.</strong> Чрез обмазката в шева могат да се добавят елементи, които му дават нужните свойства.</li>
+</ol>
+<h3>3.3 Видове обмазки</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Обмазка</th>
+<th>Код по EN ISO 2560</th>
+<th>Свойства</th>
+<th>Кога да я избереш</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Рутилова</strong></td>
+<td>R, RR</td>
+<td>Пали лесно и повторно, работи и с променлив, и с постоянен ток, шлаката пада лесно, шевът е гладък. Жилавостта е по-ниска.</td>
+<td>Обикновени конструкции, тънък метал, ремонти, начинаещи. Типичен пример: 6013</td>
+</tr>
+<tr>
+<td><strong>Рутилово-целулозна</strong></td>
+<td>RC</td>
+<td>Като рутиловата, но с по-добър провар и по-лесно заваряване вертикално надолу.</td>
+<td>Общо предназначение. Пример: ОК 46.00</td>
+</tr>
+<tr>
+<td><strong>Кисела</strong></td>
+<td>A</td>
+<td>Ситни капки, всички положения без вертикално надолу.</td>
+<td>Рядко се ползва вече</td>
+</tr>
+<tr>
+<td><strong>Базична</strong></td>
+<td>B</td>
+<td>Малко водород, най-висока якост и жилавост, включително на студ, най-малък риск от студени пукнатини. Шевът е по-груб, шлаката се маха по-трудно, пали се по-трудно. Обикновено постоянен ток, обратна полярност.</td>
+<td>Отговорни конструкции, по-дебел метал, съдове под налягане, кораби. Типичен пример: 7018</td>
+</tr>
+<tr>
+<td><strong>Целулозна</strong></td>
+<td>C</td>
+<td>Малко шлака, много газ, дълбок провар.</td>
+<td>Тръбопроводи, често вертикално надолу</td>
+</tr>
+</tbody></table></div>
+<p><strong>Правило за начинаещи:</strong> рутилов електрод за учене и обикновени неща. Базичен, когато шевът трябва да носи натоварване, металът е по-дебел или работата се изпитва.</p>
+<h3>3.4 Как да разчетеш означението</h3>
+<p>На всяка кутия има две означения: европейско (<strong>БДС EN ISO 2560</strong>) и американско (<strong>AWS A5.1</strong>). Европейското казва повече.</p>
+<figure><svg viewBox="0 0 760 400" role="img" aria-label="Как се чете означение на електрод по EN ISO 2560" font-size="13"><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Как се чете означение по БДС EN ISO 2560-A</text><text x="24" y="50" font-size="11.5" fill="var(--cds-text-secondary)">Пример: базичен електрод като ОК 48.00 (по AWS: E7018)</text><g><rect x="120" y="70" width="50" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="145" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">E</text></g><g><rect x="180" y="70" width="60" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="210" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">42</text></g><g><rect x="250" y="70" width="50" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="275" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">5</text></g><g><rect x="310" y="70" width="50" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="335" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">B</text></g><g><rect x="370" y="70" width="50" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="395" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">4</text></g><g><rect x="430" y="70" width="50" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="455" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">2</text></g><g><rect x="490" y="70" width="70" height="50" rx="6" fill="var(--cds-chart-categorical-1)" fill-opacity="0.15" stroke="var(--cds-chart-categorical-1)" stroke-width="1.5"></rect><text x="525" y="104" text-anchor="middle" font-size="24" font-weight="700" fill="var(--cds-text-primary)">H5</text></g><line x1="24" y1="150" x2="736" y2="150" stroke="var(--cds-chart-grid)"></line><g><text x="40" y="176" font-weight="700" fill="var(--cds-chart-categorical-1)">E</text><text x="120" y="176" fill="var(--cds-text-primary)">обмазан електрод за ръчно електродъгово заваряване</text></g><g><text x="40" y="206" font-weight="700" fill="var(--cds-chart-categorical-1)">42</text><text x="120" y="206" fill="var(--cds-text-primary)">граница на провлачане на наварения метал: поне 420 MPa</text></g><g><text x="40" y="236" font-weight="700" fill="var(--cds-chart-categorical-1)">5</text><text x="120" y="236" fill="var(--cds-text-primary)">жилавост: поне 47 J при −50 °C (не се чупи на студ)</text></g><g><text x="40" y="266" font-weight="700" fill="var(--cds-chart-categorical-1)">B</text><text x="120" y="266" fill="var(--cds-text-primary)">вид на обмазката: базична</text></g><g><text x="40" y="296" font-weight="700" fill="var(--cds-chart-categorical-1)">4</text><text x="120" y="296" fill="var(--cds-text-primary)">рандеман 105–125% и само постоянен ток</text></g><g><text x="40" y="326" font-weight="700" fill="var(--cds-chart-categorical-1)">2</text><text x="120" y="326" fill="var(--cds-text-primary)">положения: всички, без вертикално надолу</text></g><g><text x="40" y="356" font-weight="700" fill="var(--cds-chart-categorical-1)">H5</text><text x="120" y="356" fill="var(--cds-text-primary)">водород: до 5 ml на 100 g метал (нисководороден)</text></g><text x="24" y="390" font-size="11.5" fill="var(--cds-text-secondary)">Таблиците под скицата дават всички възможни стойности за всяко поле.</text></svg><figcaption>Фиг. 3.3 · означение по EN ISO 2560-A</figcaption></figure>
+<p><strong>Якост (второто поле)</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Граница на провлачане, мин.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>35</td>
+<td>355 MPa</td>
+</tr>
+<tr>
+<td>38</td>
+<td>380 MPa</td>
+</tr>
+<tr>
+<td>42</td>
+<td>420 MPa</td>
+</tr>
+<tr>
+<td>46</td>
+<td>460 MPa</td>
+</tr>
+<tr>
+<td>50</td>
+<td>500 MPa</td>
+</tr>
+</tbody></table></div>
+<p><strong>Жилавост (третото поле):</strong> температурата, при която металът издържа поне 47 J удар.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Z</th>
+<th>A</th>
+<th>0</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Температура</td>
+<td>няма изискване</td>
+<td>+20 °C</td>
+<td>0 °C</td>
+<td>−20 °C</td>
+<td>−30 °C</td>
+<td>−40 °C</td>
+<td>−50 °C</td>
+<td>−60 °C</td>
+</tr>
+</tbody></table></div>
+<p><strong>Рандеман и вид ток (предпоследното число)</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Рандеман</th>
+<th>Ток</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 / 2</td>
+<td>до 105%</td>
+<td>1: AC и DC · 2: само DC</td>
+</tr>
+<tr>
+<td>3 / 4</td>
+<td>105–125%</td>
+<td>3: AC и DC · 4: само DC</td>
+</tr>
+<tr>
+<td>5 / 6</td>
+<td>125–160%</td>
+<td>5: AC и DC · 6: само DC</td>
+</tr>
+<tr>
+<td>7 / 8</td>
+<td>над 160%</td>
+<td>7: AC и DC · 8: само DC</td>
+</tr>
+</tbody></table></div>
+<p>Рандеманът показва колко метал се наварява спрямо масата на тела. Над 100% значи, че в обмазката има метален прах.</p>
+<p><strong>Положение (последното число)</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Положения</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Всички</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Всички, без вертикално надолу</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Челен шев отгоре; ъглов шев отгоре и хоризонтално</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Челен и ъглов шев отгоре</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Вертикално надолу и както при 3</td>
+</tr>
+</tbody></table></div>
+<p><strong>Водород:</strong> H5, H10, H15 означават до 5, 10 или 15 ml водород на 100 g метал. Колкото по-малко, толкова по-малък е рискът от студени пукнатини.</p>
+<p><strong>Американското означение (AWS A5.1)</strong>, например <strong>E7018</strong>:</p>
+<ul>
+<li><strong>E</strong>: електрод.</li>
+<li><strong>70</strong>: якост на опън поне 70 000 psi (около 480 MPa). При E6013 е 60 000 psi (около 415 MPa).</li>
+<li><strong>1</strong>: всички положения.</li>
+<li><strong>8</strong>: вид обмазка и ток. <strong>8</strong> е базична нисководородна, <strong>3</strong> е рутилова за AC и DC.</li>
+</ul>
+<p><strong>Чести електроди в България</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>EN ISO 2560-A</th>
+<th>AWS</th>
+<th>Обмазка</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Вежен</td>
+<td>E 38 0 RR 12</td>
+<td>E6013</td>
+<td>рутилова</td>
+</tr>
+<tr>
+<td>ОК 46.00</td>
+<td>E 38 0 RC 11</td>
+<td>E6013</td>
+<td>рутилово-целулозна</td>
+</tr>
+<tr>
+<td>Норд</td>
+<td>E 42 5 B 42 H5</td>
+<td>E7018-1</td>
+<td>базична</td>
+</tr>
+<tr>
+<td>ОК 48.00</td>
+<td>E 42 4 B 42 H5</td>
+<td>E7018</td>
+<td>базична</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p>Таблиците с кодовете по EN ISO 2560 са описани по общоизвестната структура на стандарта. При съмнение провери кутията на конкретния електрод.</p>
+</blockquote>
+<h3>3.5 Ток и полярност</h3>
+<ul>
+<li><strong>Променлив ток (AC)</strong> идва от по-старите трансформаторни апарати. С него работят рутиловите електроди.</li>
+<li><strong>Постоянен ток (DC)</strong> идва от инверторите. Повечето съвременни апарати, включително малките, са такива. Дъгата е по-стабилна.</li>
+<li>При постоянен ток има значение <strong>кой кабел къде е</strong>.</li>
+</ul>
+<figure><svg viewBox="0 0 760 340" role="img" aria-label="Обратна и права полярност" font-size="13"><text x="24" y="30" font-size="15" font-weight="600" fill="var(--cds-text-primary)">Полярност при постоянен ток</text><text x="40" y="66" font-weight="600" fill="var(--cds-text-primary)">Обратна полярност (DC+, „+“ на електрода)</text><text x="420" y="66" font-weight="600" fill="var(--cds-text-primary)">Права полярност (DC−, „−“ на електрода)</text><g><rect x="40" y="80" width="120" height="70" rx="6" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><circle cx="70" cy="135" r="9" fill="none" stroke="var(--cds-text-primary)" stroke-width="1.5"></circle><circle cx="130" cy="135" r="9" fill="none" stroke="var(--cds-text-primary)" stroke-width="1.5"></circle><path d="M65 135H75M70 130V140" stroke="var(--cds-text-primary)" stroke-width="1.5"></path><path d="M125 135H135" stroke="var(--cds-text-primary)" stroke-width="1.5"></path><rect x="200" y="250" width="150" height="16" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><line x1="275" y1="150" x2="275" y2="238" stroke="var(--cds-chart-axis)" stroke-width="5"></line><rect x="263" y="130" width="24" height="22" rx="4" fill="var(--cds-text-primary)"></rect><path d="M70 144C70 200 220 120 263 140" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="3"></path><path d="M130 144C130 280 200 280 220 262" fill="none" stroke="var(--cds-chart-axis)" stroke-width="3"></path></g><g><rect x="420" y="80" width="120" height="70" rx="6" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><circle cx="450" cy="135" r="9" fill="none" stroke="var(--cds-text-primary)" stroke-width="1.5"></circle><circle cx="510" cy="135" r="9" fill="none" stroke="var(--cds-text-primary)" stroke-width="1.5"></circle><path d="M445 135H455M450 130V140" stroke="var(--cds-text-primary)" stroke-width="1.5"></path><path d="M505 135H515" stroke="var(--cds-text-primary)" stroke-width="1.5"></path><rect x="580" y="250" width="150" height="16" fill="var(--cds-chart-reference-tint)" stroke="var(--cds-chart-axis)" stroke-width="1.25"></rect><line x1="655" y1="150" x2="655" y2="238" stroke="var(--cds-chart-axis)" stroke-width="5"></line><rect x="643" y="130" width="24" height="22" rx="4" fill="var(--cds-text-primary)"></rect><path d="M510 144C510 200 600 120 643 140" fill="none" stroke="var(--cds-chart-categorical-1)" stroke-width="3"></path><path d="M450 144C450 280 580 280 600 262" fill="none" stroke="var(--cds-chart-axis)" stroke-width="3"></path></g><text x="300" y="126" font-size="11.5" fill="var(--cds-text-primary)">щипка</text><text x="680" y="126" font-size="11.5" fill="var(--cds-text-primary)">щипка</text><text x="275" y="286" font-size="11.5" fill="var(--cds-text-secondary)">детайл (маса)</text><text x="655" y="286" font-size="11.5" fill="var(--cds-text-secondary)">детайл (маса)</text><text x="40" y="316" font-size="11.5" fill="var(--cds-text-primary)">Базични електроди (7018) — по-дълбок провар</text><text x="420" y="316" font-size="11.5" fill="var(--cds-text-primary)">Рутилови (6013) могат и така, както и с AC</text><text x="40" y="334" font-size="11.5" fill="var(--cds-chart-categorical-1)">синьо — кабелът към щипката с електрода</text></svg><figcaption>Фиг. 3.4 · обратна и права полярност</figcaption></figure>
+<ul>
+<li><strong>Обратна полярност (DC+):</strong> щипката с електрода е на <strong>плюс</strong>. Така се заварява с базичните електроди и с повечето други.</li>
+<li><strong>Права полярност (DC−):</strong> щипката е на <strong>минус</strong>. Ползва се по-рядко, например за тънък метал с някои рутилови електроди.</li>
+<li><strong>Винаги проверявай кутията.</strong> Там е отбелязано с ~ (променлив), = (+) (обратна) или = (−) (права).</li>
+</ul>
+<h3>3.6 Избор на диаметър и ток</h3>
+<p><strong>Диаметърът се избира според дебелината на метала.</strong> Ориентир за един слой:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Дебелина на метала</th>
+<th>Диаметър на електрода</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1,5–2 мм</td>
+<td>1,6–2,0 мм</td>
+</tr>
+<tr>
+<td>2–4 мм</td>
+<td>2,5–3,2 мм</td>
+</tr>
+<tr>
+<td>4–8 мм</td>
+<td>3,2–4,0 мм</td>
+</tr>
+<tr>
+<td>8–12 мм</td>
+<td>4,0–5,0 мм</td>
+</tr>
+<tr>
+<td>над 12 мм</td>
+<td>4,0–5,0 мм, на няколко слоя</td>
+</tr>
+</tbody></table></div>
+<p>При многослойни шевове коренът се прави с по-тънък електрод, а следващите слоеве с по-дебел.</p>
+<p><strong>Токът</strong> се изчислява грубо като <strong>I = k × d</strong>, където d е диаметърът в мм, а k е между 40 и 50 за обикновени стомани и около 30 за високолегирани стомани и чугун.</p>
+<ul>
+<li>Пример: електрод 3,2 мм × 40 = около 130 A.</li>
+<li><strong>Вертикално и таван:</strong> свали с 10–15%.</li>
+<li>Точните граници са <strong>на кутията</strong> и са с предимство. За един рутилов електрод от каталога на ESAB те са: 2,5 мм → 60–90 A; 3,2 мм → 90–140 A; 4,0 мм → 140–190 A.</li>
+</ul>
+<p><strong>Как разбираш, че токът е грешен:</strong></p>
+<ul>
+<li><strong>Твърде нисък:</strong> електродът залепва, дъгата прекъсва, шевът е тесен и висок и не се слива с метала.</li>
+<li><strong>Твърде висок:</strong> много пръски, електродът почервенява, подрез, прогаряне на тънък метал.</li>
+</ul>
+<h3>3.7 Как се избира електрод</h3>
+<p>Отговори си на тези въпроси подред:</p>
+<ol>
+<li><strong>Какъв е металът?</strong> Обикновена стомана, неръждавейка, чугун… За всеки има отделни електроди.</li>
+<li><strong>Колко здрав трябва да е шевът?</strong> Якостта на електрода трябва да е поне колкото на основния метал. За S235 стига E 38. За S355 вземи E 42 или повече.</li>
+<li><strong>Ще се натоварва ли, ще е ли на студ, проверява ли се?</strong> Ако да, вземи <strong>базичен</strong>.</li>
+<li><strong>В какво положение?</strong> Провери последното число в означението.</li>
+<li><strong>Какъв апарат имаш?</strong> Ако е само AC, базичен с „само DC“ няма да работи.</li>
+</ol>
+<h3>3.8 Съхранение и изсушаване</h3>
+<p>Обмазката поема влага от въздуха. Влажният електрод пали трудно, пръска и дава <strong>пори</strong> и <strong>водород в шева</strong>, а оттам и <strong>студени пукнатини</strong>.</p>
+<p><strong>Условия за съхранение по ESAB:</strong> в оригиналната опаковка, в сухо и отоплено помещение.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Температура в склада</th>
+<th>Макс. относителна влажност</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5–15 °C</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>15–25 °C</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>над 25 °C</td>
+<td>40%</td>
+</tr>
+</tbody></table></div>
+<p>При спазени условия електродите се пазят до около 3 години. Първо се ползват най-старите кутии.</p>
+<p><strong>Изсушаване:</strong></p>
+<ul>
+<li><strong>Базичните</strong> за по-якостни стомани (граница на провлачане от 355 MPa нагоре) се изсушават при <strong>300–350 °C</strong> преди работа, освен ако са във вакуумна опаковка. Изсушените се държат в пещ за електроди и се вадят малко по малко.</li>
+<li><strong>Рутиловите</strong> обикновено не се нуждаят от изсушаване. Ако са навлажнени, се сушат на по-ниска температура, например около 150 °C за 1 час.</li>
+<li><strong>Винаги гледай кутията:</strong> там са температурата и времето за конкретния електрод.</li>
+</ul>
+<p><strong>Признаци за влажен електрод:</strong> трудно палене, съскаща и нестабилна дъга, повече пръски, пори в шева, обмазка с бели петна или напукана.</p>
+
+<section class="quiz" id="quiz" aria-live="polite"><h2>Самопроверка</h2><p>Тестът се зарежда…</p></section>
+<script type="application/json" id="quiz-data">[{"q":"Електрод е означен „Ø 3,2“. Кое е 3,2 мм?","o":["Диаметърът на тела","Диаметърът с обмазката","Дебелината на обмазката","Препоръчителната дебелина на метала"],"a":0,"e":"Диаметърът на електрода винаги е диаметърът на металната сърцевина (тела), не на обмазката."},{"q":"Носеща конструкция от S355 на открито през зимата. Какъв електрод?","o":["Рутилов, пали по-лесно","Базичен","Целулозен","Няма значение"],"a":1,"e":"Базичният дава най-висока жилавост и най-малко водород. Шевът е носещ, стоманата е по-якостна, а студът увеличава риска от крехко разрушаване."},{"q":"Какво означава „5“ в E 42 5 B 42 H5?","o":["Положение: всички","Жилавост: поне 47 J при −50 °C","До 5 ml водород","Рандеман 500%"],"a":1,"e":"Третото поле е жилавостта. 5 значи поне 47 J удар при −50 °C. Водородът е H5 в края."},{"q":"Апаратът ти дава само променлив ток (AC). Става ли електрод „…B 42…“?","o":["Да, всички електроди работят с AC","Не, 4 значи само постоянен ток","Да, ако увеличиш тока","Не, защото B е само за TIG"],"a":1,"e":"Предпоследното число 4 значи рандеман 105–125% и само постоянен ток (DC)."},{"q":"Металът е 3 мм. Кой избор е най-разумен като начало?","o":["Електрод 2,5 мм на около 80–100 A","Електрод 5,0 мм на 200 A","Електрод 1,6 мм на 140 A","Електрод 4,0 мм на 60 A"],"a":0,"e":"За 2–4 мм се ползва 2,5–3,2 мм. Грубо I = 40 × d, а точните граници са на кутията (за 2,5 мм обикновено 60–90 A)."},{"q":"Какво значи „обратна полярност“ (DC+)?","o":["Масата е на плюса","Щипката с електрода е на плюса","Апаратът е на променлив ток","Кабелите са разменени по грешка"],"a":1,"e":"При обратна полярност щипката с електрода е на плюс, а масата на минус. Така се заварява с базичните електроди."}]</script>
+<div class="pager"><a href="modul-2.html"><small>← Модул 2</small>Как работи заваряването</a><a class="next" href="modul-4.html"><small>Модул 4 →</small>Стомани и заваряемост</a></div>
+<footer>Учебен материал, написан наново по учебни презентации, наръчници на ESAB, технически статии и стандарти (БДС EN ISO). Не замества обучение с инструктор и не е официален стандарт. При съмнение водещи са инструкцията на производителя, чертежът и указанията на инструктора.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
