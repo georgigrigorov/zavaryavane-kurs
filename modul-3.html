@@ -287,7 +287,12 @@
 </tr>
 </tbody></table></div>
 <p>При многослойни шевове коренът се прави с по-тънък електрод, а следващите слоеве с по-дебел.</p>
-<p><strong>Токът</strong> се изчислява грубо като <strong>I = k × d</strong>, където d е диаметърът в мм, а k е между 40 и 50 за обикновени стомани и около 30 за високолегирани стомани и чугун.</p>
+<p><strong>Токът</strong> се изчислява грубо по формулата:</p>
+<div class="formula"><div class="formula-title">Ток на заваряване, груба оценка</div><div class="formula-body"><span class="term res" tabindex="0" role="button" aria-label="Ток на заваряване"><span class="sym">I</span><span class="tip" role="tooltip"><b>Ток на заваряване</b>В ампери (A). Това е стойността, която нагласяш на апарата.</span></span> <span class="op">≈</span> <span class="term " tabindex="0" role="button" aria-label="Коефициент"><span class="sym">k</span><span class="tip" role="tooltip"><b>Коефициент</b>40–50 за обикновени стомани. Около 30 за високолегирани стомани (неръждавейка) и чугун. Начинаещите започват от долната граница.</span></span> <span class="op">×</span> <span class="term " tabindex="0" role="button" aria-label="Диаметър на електрода"><span class="sym">d</span><span class="tip" role="tooltip"><b>Диаметър на електрода</b>В милиметри, диаметърът на тела (виж 3.1), например 2,5 или 3,2.</span></span></div><div class="formula-hint">Посочи или докосни символ, за да видиш какво значи.</div><div class="formula-foot">Точните граници са на кутията на електрода и са с предимство.</div><div class="calc" data-calc="current"><div class="calc-title">Изчисли сам</div><div class="calc-grid calc-grid-wide">
+<label><span>Електрод, мм</span><select name="d"><option>1.6</option><option>2.0</option><option selected>2.5</option><option>3.2</option><option>4.0</option><option>5.0</option></select></label>
+<label><span>Метал</span><select name="m"><option value="std" selected>обикновена стомана</option><option value="alloy">неръждавейка / чугун</option></select></label>
+<label class="check"><input type="checkbox" name="pos"><span>вертикално или таван</span></label>
+</div><div class="calc-out" aria-live="polite"></div></div></div>
 <ul>
 <li>Пример: електрод 3,2 мм × 40 = около 130 A.</li>
 <li><strong>Вертикално и таван:</strong> свали с 10–15%.</li>

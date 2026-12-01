@@ -125,3 +125,73 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
   .quiz { padding: 18px; margin-left: -4px; margin-right: -4px; }
 }
 @media print { .topbar, nav.side, .quiz, .pager { display: none; } .layout { display: block; } }
+/* formulas */
+.formula { margin: 24px 0; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.formula-title { font-size: 13px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+.formula-body { font-size: 22px; line-height: 1.2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; font-variant-numeric: tabular-nums; }
+.formula-body .op { color: var(--muted); padding: 0 2px; }
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; }
+.frac .num { padding: 0 4px 4px; border-bottom: 1.5px solid var(--text); white-space: nowrap; }
+.frac .den { padding-top: 4px; }
+.term { position: relative; display: inline-block; cursor: help; outline: none; }
+.term .sym { display: inline-block; padding: 1px 4px; border-radius: 6px; border-bottom: 2px dotted var(--accent); font-weight: 600; transition: background .15s; }
+.term.k .sym { font-weight: 500; border-bottom-color: var(--muted); }
+.term.res .sym { color: var(--accent); }
+.term:hover .sym, .term:focus .sym, .term.open .sym { background: var(--accent-soft); }
+.term:focus-visible .sym { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tip { position: absolute; z-index: 10; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 260px; padding: 10px 12px; border-radius: 10px; background: var(--text); color: var(--bg); font-size: 14px; font-weight: 400; line-height: 1.45; text-align: left; box-shadow: 0 6px 20px rgba(0,0,0,.18); opacity: 0; visibility: hidden; transition: opacity .12s; pointer-events: none; }
+.tip b { display: block; margin-bottom: 2px; }
+.term:hover .tip, .term:focus .tip, .term.open .tip { opacity: 1; visibility: visible; }
+.formula-hint { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.formula-foot { margin-top: 6px; font-size: 14px; color: var(--muted); }
+.calc { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.calc-title { font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+.calc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; }
+.calc-grid-wide { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.calc label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+.calc label.check { flex-direction: row; align-items: center; gap: 8px; color: var(--text); font-size: 15px; align-self: end; min-height: 42px; }
+.calc input[type=number], .calc select { font: inherit; font-size: 16px; color: var(--text); background: var(--bg); border: 1.5px solid var(--line); border-radius: 8px; padding: 8px 10px; width: 100%; min-height: 42px; }
+.calc input:focus, .calc select:focus { outline: none; border-color: var(--accent); }
+.calc input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--accent); }
+.calc-out { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); font-size: 16px; }
+.calc-out .big { font-size: 26px; font-weight: 700; display: block; line-height: 1.2; }
+@media (max-width: 640px) {
+  .formula { padding: 16px; margin-left: -4px; margin-right: -4px; }
+  .formula-body { font-size: 19px; }
+  .tip { position: fixed; left: 16px; right: 16px; bottom: 16px; top: auto; transform: none; max-width: none; width: auto; font-size: 15px; }
+}
+/* periodic tiles */
+:root { --el-tm: #e7eefb; --el-tm-b: #9db6e3; --el-nm: #e6f3ea; --el-nm-b: #94c9a6; --el-md: #f6eedd; --el-md-b: #d6b977; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --el-tm: #1e2a40; --el-tm-b: #3f5a8a; --el-nm: #1b2e22; --el-nm-b: #3d7050; --el-md: #33291a; --el-md-b: #7a6235; } }
+:root[data-theme="dark"] { --el-tm: #1e2a40; --el-tm-b: #3f5a8a; --el-nm: #1b2e22; --el-nm-b: #3d7050; --el-md: #33291a; --el-md-b: #7a6235; }
+.el .tile { display: inline-grid; grid-template-rows: auto 1fr auto; width: 54px; height: 60px; padding: 3px 5px; border-radius: 6px; border: 1.5px solid var(--el-tm-b); background: var(--el-tm); color: var(--text); text-align: center; line-height: 1; transition: transform .12s, box-shadow .12s; vertical-align: middle; }
+.el-nm .tile { background: var(--el-nm); border-color: var(--el-nm-b); }
+.el-md .tile { background: var(--el-md); border-color: var(--el-md-b); }
+.el-bad .tile { border-color: var(--bad); border-width: 2px; }
+.el .z { font-size: 10px; text-align: left; color: var(--muted); font-weight: 500; }
+.el .s { font-size: 21px; font-weight: 700; align-self: center; }
+.el .nm { font-size: 8.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.el:hover .tile, .el:focus .tile, .el.open .tile { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+.el:focus-visible .tile { outline: 2px solid var(--accent); outline-offset: 2px; }
+.el .tip i { display: block; font-style: normal; opacity: .7; font-size: 12px; margin-bottom: 4px; }
+.el.sm .tile { width: 44px; height: 50px; padding: 2px 4px; }
+.el.sm .s { font-size: 17px; }
+.el.sm .nm { font-size: 7.5px; }
+td .el { margin: 2px 4px 2px 0; }
+.el-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin: 16px 0 4px; align-items: center; }
+.el-legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; border: 1.5px solid; }
+.el-legend .sw.el-tm { background: var(--el-tm); border-color: var(--el-tm-b); }
+.el-legend .sw.el-nm { background: var(--el-nm); border-color: var(--el-nm-b); }
+.el-legend .sw.el-md { background: var(--el-md); border-color: var(--el-md-b); }
+.el-legend .sw.el-bad-sw { background: transparent; border: 2px solid var(--bad); }
+.formula-body .frac .num .el .tile { width: 46px; height: 52px; }
+.formula-body .frac .num .el .s { font-size: 18px; }
+.table-wrap { overflow: visible; }
+@media (max-width: 860px) { .table-wrap { overflow-x: auto; } }
+.tip { white-space: normal; width: 260px; max-width: 80vw; }
+.el .tile { width: 62px; }
+.el .nm { font-size: 8px; overflow: visible; text-overflow: clip; }
+.el.sm .tile { width: 52px; }
+.el.sm .nm { font-size: 7px; }
+.formula-body .frac .num .el .tile { width: 58px; }
+@media (max-width: 640px) { .tip { width: auto; max-width: none; } }

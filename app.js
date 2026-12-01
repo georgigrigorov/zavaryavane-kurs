@@ -84,3 +84,46 @@
 
   renderQ();
 })();
+
+// formula tooltips (tap to toggle) and calculators
+(function () {
+  document.addEventListener('click', function (e) {
+    var term = e.target.closest && e.target.closest('.term');
+    document.querySelectorAll('.term.open').forEach(function (x) { if (x !== term) x.classList.remove('open'); });
+    if (term) term.classList.toggle('open');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.term.open').forEach(function (x) { x.classList.remove('open'); x.blur(); });
+  });
+  var fmt = function (x, d) { return x.toFixed(d).replace('.', ','); };
+  var num = function (el) { var v = parseFloat(String(el.value).replace(',', '.')); return isNaN(v) ? 0 : v; };
+  var calcs = {
+    ceq: function (box, out) {
+      var g = {}; box.querySelectorAll('input').forEach(function (i) { g[i.name] = num(i); });
+      var v = g.C + g.Mn / 6 + (g.Cr + g.Mo + g.V) / 5 + (g.Ni + g.Cu) / 15;
+      var band = v < 0.25 ? 'без ограничения' : v < 0.35 ? 'добра' : v < 0.45 ? 'ограничена: при дебел лист или студ, подгряване' : 'трудна: почти сигурно подгряване';
+      out.innerHTML = '<span class="big">Cекв ≈ ' + fmt(v, 2) + '</span>Заваряемост: ' + band + '.';
+    },
+    current: function (box, out) {
+      var d = parseFloat(box.querySelector('[name=d]').value);
+      var alloy = box.querySelector('[name=m]').value === 'alloy';
+      var pos = box.querySelector('[name=pos]').checked;
+      var lo = alloy ? 30 : 40, hi = alloy ? 30 : 50;
+      var f = pos ? 0.875 : 1;
+      var a = Math.round(lo * d * f / 5) * 5, b = Math.round(hi * d * f / 5) * 5;
+      out.innerHTML = '<span class="big">I ≈ ' + (a === b ? a : a + '–' + b) + ' A</span>' + (pos ? 'Свалено с около 12 % за вертикално или таван. ' : '') + 'Провери границите на кутията и направи проба на отпадък.';
+    },
+    az: function (box, out, src) {
+      var z = box.querySelector('[name=z]'), a = box.querySelector('[name=a]');
+      if (src === a) z.value = fmt(num(a) * 1.414, 1).replace(',', '.'); else a.value = fmt(num(z) * 0.707, 1).replace(',', '.');
+      out.innerHTML = '<span class="big">a' + fmt(num(a), 1) + ' ≈ z' + fmt(num(z), 1) + '</span>На чертежа гледай буквата: a5 е по-голям шев от z5.';
+    }
+  };
+  document.querySelectorAll('.calc').forEach(function (box) {
+    var fn = calcs[box.getAttribute('data-calc')], out = box.querySelector('.calc-out');
+    if (!fn) return;
+    box.addEventListener('input', function (e) { fn(box, out, e.target); });
+    box.addEventListener('change', function (e) { fn(box, out, e.target); });
+    fn(box, out, null);
+  });
+})();
