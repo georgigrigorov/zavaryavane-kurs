@@ -115,6 +115,7 @@
     box.innerHTML = '';
     box.appendChild(el('h2', null, 'Самопроверка'));
     box.appendChild(el('div', 'progress', 'Въпрос ' + (i + 1) + ' от ' + data.length));
+    if (item.x) { var xt = el('span', 'exam-tag', 'На изпита'); xt.title = 'Въпрос от примерния изпитен тест'; box.appendChild(xt); }
     box.appendChild(el('div', 'q', item.q));
     var opts = el('div', 'opts');
     item.o.forEach(function (text, k) {
@@ -160,6 +161,7 @@
       var li = el('li');
       li.appendChild(el('span', 'tag ' + (ok ? 'ok' : 'bad'), ok ? '✓ ' : '✗ '));
       li.appendChild(document.createTextNode(item.q));
+      if (item.x) { var xt = el('span', 'exam-tag', 'На изпита'); li.appendChild(document.createTextNode(' ')); li.appendChild(xt); }
       if (!ok) { var p = el('div', null, 'Верен отговор: ' + item.o[item.a]); p.style.color = 'var(--muted)'; li.appendChild(p); }
       ul.appendChild(li);
     });
@@ -203,6 +205,22 @@
       var f = pos ? 0.875 : 1;
       var a = Math.round(lo * d * f / 5) * 5, b = Math.round(hi * d * f / 5) * 5;
       out.innerHTML = '<span class="big">I ≈ ' + (a === b ? a : a + '–' + b) + ' A</span>' + (pos ? 'Свалено с около 12 % за вертикално или таван. ' : '') + 'Провери границите на кутията и направи проба на отпадък.';
+    },
+    speed: function (box, out) {
+      var g = {}; box.querySelectorAll('input').forEach(function (i) { g[i.name] = num(i); });
+      var F = 1.2 * g.z * g.z / 2;
+      var v = F > 0 ? g.a * g.I / (7.8 * F) : 0;
+      out.innerHTML = '<span class="big">Vз ≈ ' + fmt(v, 1) + ' m/h ≈ ' + fmt(v * 100 / 60, 0) + ' см/мин</span>Сечение на шева ≈ ' + fmt(F, 0) + ' мм². На практика 10–20 см/мин е обичайно за електрожен.';
+    },
+    passes: function (box, out) {
+      var F = num(box.querySelector('[name=F]')), d = num(box.querySelector('[name=d]'));
+      var lo = F - 7 * d <= 0 ? 1 : Math.ceil((F - 7 * d) / (10 * d) + 1);
+      out.innerHTML = '<span class="big">n ≈ ' + lo + (lo === 1 ? ' слой' : ' слоя') + '</span>Сметнато със средните стойности F1 = 7 × d и Fсл = 10 × d.';
+    },
+    strength: function (box, out) {
+      var g = {}; box.querySelectorAll('input').forEach(function (i) { g[i.name] = num(i); });
+      var A = g.a * g.l, tau = A > 0 ? g.F * 1000 / A : 0, ok = tau <= g.t;
+      out.innerHTML = '<span class="big">τ ≈ ' + fmt(tau, 1) + ' MPa ' + (ok ? '≤ ' : '> ') + fmt(g.t, 0) + '</span>' + (ok ? 'Шевът издържа. Резерв: ' + fmt(tau > 0 ? g.t / tau : 0, 1) + ' пъти.' : 'Шевът е малък за тази сила: увеличи a или дължината.');
     },
     az: function (box, out, src) {
       var z = box.querySelector('[name=z]'), a = box.querySelector('[name=a]');
