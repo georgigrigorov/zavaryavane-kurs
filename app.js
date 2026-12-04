@@ -115,7 +115,7 @@
     box.innerHTML = '';
     box.appendChild(el('h2', null, 'Самопроверка'));
     box.appendChild(el('div', 'progress', 'Въпрос ' + (i + 1) + ' от ' + data.length));
-    if (item.x) { var xt = el('span', 'exam-tag', 'На изпита'); xt.title = 'Въпрос от примерния изпитен тест'; box.appendChild(xt); }
+    if (item.x) { var xt = el('span', 'exam-tag', 'На изпита'); xt.title = 'Въпрос от изпитен тест за заварчик'; box.appendChild(xt); }
     box.appendChild(el('div', 'q', item.q));
     var opts = el('div', 'opts');
     item.o.forEach(function (text, k) {
